@@ -12,8 +12,8 @@ from aiogram.fsm.context import FSMContext
 # ================== НАСТРОЙКИ ==================
 BOT_TOKEN = "8180824148:AAGfkJuYHruwEnKCkpVf0G2ETFxKSKhWYG4"
 
-ALLOWED_USER_ID = 715016447
-TARGET_CHAT_ID = -1001626372806
+ALLOWED_USER_ID = 1237874605
+TARGET_CHAT_ID = -1003115648437
 
 MAX_LENGTH = 100
 COOLDOWN_SECONDS = 300  # 5 минут
@@ -159,3 +159,4 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+
